@@ -1,1 +1,1 @@
-Welcome to the upmpdcli-docker wiki!
+Screenshots: [Linn Kazoo](https://github.com/GioF71/upmpdcli-docker/wiki/Linn-Kazoo-Screenshots)
